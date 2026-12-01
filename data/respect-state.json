@@ -1,5 +1,5 @@
 {
- "lastBlock": 160225050,
+ "lastBlock": 160281735,
  "wallets": [
   "0x007aefc84c5e47bcc0f6f1e7028196e18f574398",
   "0x03726e10565402a1137960ba06681754be7fe05f",
@@ -182,6 +182,6 @@
   "0x8a1891e106b504656c525b3c45a3e95f7a73a73e",
   "0x807061df657a7697c04045da7d16d941861caabc"
  ],
- "transfersSinceSeed": 24,
- "updated": "2026-11-30T14:28:16Z"
+ "transfersSinceSeed": 28,
+ "updated": "2026-12-01T21:57:49Z"
 }
