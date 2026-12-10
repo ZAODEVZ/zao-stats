@@ -1,10 +1,10 @@
 # ZAO stats
 
-Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-09T17:22:49Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
+Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-10T18:56:41Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
 
 ## ZAO Respect holders
 
-Optimism block 160,619,087, 2026-12-09T17:22:49Z.
+Optimism block 160,665,102, 2026-12-10T18:56:41Z.
 
 | | OG Respect (ERC-20) | ZOR Respect (ERC-1155) | Both |
 |---|--:|--:|--:|
@@ -42,7 +42,7 @@ Top 10 wallets hold 45.2% of all Respect held. 3 wallets are a smart contract. S
 | 24 | `0x849e1c0b2460979d2f7c77b87b90c65c70406421` | 0 | 670 | 670 | 1.1% |
 | 25 | `0x547f8b793362df477a23af6ee05f8e4e291a2ee4` | 299 | 288 | 587 | 1.0% |
 
-All 175 wallets: `data/respect/2026-12-09.json` or the site.
+All 175 wallets: `data/respect/2026-12-10.json` or the site.
 
 **What this list is and is not** (Zaal's notes from the 31 Oct snapshot, still true until the proposals named execute):
 
@@ -56,17 +56,17 @@ All 175 wallets: `data/respect/2026-12-09.json` or the site.
 
 ## WaveWarZ
 
-wavewarz.info public API, 2026-12-09T17:23:00Z.
+wavewarz.info public API, 2026-12-10T18:56:50Z.
 
 | | |
 |---|--:|
-| Battles | 1,765 (1,557 decided) |
-| By kind | 67 main events, 203 main battles, 1,524 quick, 38 community |
-| Trading volume | 1,026.6 SOL (about $63,734), last 7 days 3.75 SOL |
-| Paid to artists | 16.3 SOL (about $1,012), automatic, 1% of volume plus settlement bonus |
-| Trader withdrawals | 536.1 SOL (about $33,281) over 3,751 claims |
-| Artists and songs | 1,219 artist names, 1,221 songs |
-| SOL price used | $62.08 |
+| Battles | 1,769 (1,561 decided) |
+| By kind | 67 main events, 203 main battles, 1,528 quick, 38 community |
+| Trading volume | 1,027.6 SOL (about $60,628), last 7 days 3.7 SOL |
+| Paid to artists | 16.32 SOL (about $963), automatic, 1% of volume plus settlement bonus |
+| Trader withdrawals | 536.4 SOL (about $31,647) over 3,754 claims |
+| Artists and songs | 1,222 artist names, 1,224 songs |
+| SOL price used | $59 |
 
 | # | Artist | Battles | Wins | Win rate | Vol SOL | Songs |
 |--:|---|--:|--:|--:|--:|--:|
@@ -86,7 +86,7 @@ wavewarz.info public API, 2026-12-09T17:23:00Z.
 | 14 | LUI | 13 | 8 | 62% | 88.79 | 2 |
 | 15 | Geek Myth | 10 | 8 | 80% | 39.21 | 2 |
 
-Battles a month: 2026-01 146, 2026-02 179, 2026-03 198, 2026-04 184, 2026-05 135, 2026-06 137, 2026-07 165, 2026-08 154, 2026-09 114, 2026-10 90, 2026-11 66, 2026-12 20.
+Battles a month: 2026-01 146, 2026-02 179, 2026-03 198, 2026-04 184, 2026-05 135, 2026-06 137, 2026-07 165, 2026-08 154, 2026-09 114, 2026-10 90, 2026-11 66, 2026-12 24.
 
 ## How it updates
 
