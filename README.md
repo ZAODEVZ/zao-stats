@@ -1,23 +1,23 @@
 # ZAO stats
 
-Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-13T18:28:33Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
+Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-14T20:01:23Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
 
 ## ZAO Respect holders
 
-Optimism block 160,793,859, 2026-12-13T18:28:33Z.
+Optimism block 160,839,844, 2026-12-14T20:01:23Z.
 
 | | OG Respect (ERC-20) | ZOR Respect (ERC-1155) | Both |
 |---|--:|--:|--:|
-| Held by wallets in this list | 38,484 | 21,664 | 60,148 |
-| Contract total | 38,484 (totalSupply) | 21,664 (totalRespect) | |
-| Wallets holding | 122 | 74 | 175 wallets, 21 hold both |
+| Held by wallets in this list | 38,484 | 22,240 | 60,724 |
+| Contract total | 38,484 (totalSupply) | 22,240 (totalRespect) | |
+| Wallets holding | 122 | 78 | 178 wallets, 22 hold both |
 
-Top 10 wallets hold 45.2% of all Respect held. 3 wallets are a smart contract. Since Zaal's 31 Oct 2026 snapshot (block 158,930,150): 34 transfers, 0 new wallets, 21 balances changed.
+Top 10 wallets hold 44.9% of all Respect held. 6 wallets are a smart contract. Since Zaal's 31 Oct 2026 snapshot (block 158,930,150): 41 transfers, 3 new wallets, 25 balances changed.
 
 | # | Wallet | OG | ZOR | Total | Share |
 |--:|---|--:|--:|--:|--:|
-| 1 | `0x7234c36a71ec237c2ae7698e8916e0735001e9af` | 3,094 | 1,024 | 4,118 | 6.8% |
-| 2 | `0x8d43a3fc2fed663bf6b82ea4792c0e5239d5ee66` | 1,914 | 1,884 | 3,798 | 6.3% |
+| 1 | `0x7234c36a71ec237c2ae7698e8916e0735001e9af` | 3,094 | 1,050 | 4,144 | 6.8% |
+| 2 | `0x8d43a3fc2fed663bf6b82ea4792c0e5239d5ee66` | 1,914 | 1,926 | 3,840 | 6.3% |
 | 3 | `0x29f5dee65e1fb856b816eab4f0b702c10e5eaa34` | 2,512 | 1,176 | 3,688 | 6.1% |
 | 4 | `0x7990d756acf4e12afc41f995130a33925fb868ee` | 3,079 | 0 | 3,079 | 5.1% |
 | 5 | `0xfab9a3d37999e12252b47468d2ffd4be15936012` | 2,310 | 356 | 2,666 | 4.4% |
@@ -25,16 +25,16 @@ Top 10 wallets hold 45.2% of all Respect held. 3 wallets are a smart contract. S
 | 7 | `0x64a15b1d2de581097cb48e5d82619203e24bb3e1` | 1,265 | 840 | 2,105 | 3.5% |
 | 8 | `0x2d9cbc4ecfbd1b8f66aa798fd51585ae058daa8b` | 825 | 1,102 | 1,927 | 3.2% |
 | 9 | `0xb7f4b9caba6bb0aeaa2b5d8df23e2b59c192bdbb` | 611 | 1,024 | 1,635 | 2.7% |
-| 10 | `0x744cdf12d5d289db118ed9293c10cfa952169071` | 1,499 | 110 | 1,609 | 2.7% |
+| 10 | `0x744cdf12d5d289db118ed9293c10cfa952169071` | 1,499 | 110 | 1,609 | 2.6% |
 | 11 | `0x29185eb8cfd22aa719529217bfbade61677e0ad2` | 600 | 978 | 1,578 | 2.6% |
-| 12 | `0xa70fe49c71529808eb881455073beded47f7016c` | 1,379 | 0 | 1,379 | 2.3% |
-| 13 | `0xc96ab83c1b1605c9cf5ecc661a415e41423185d8` | 468 | 880 | 1,348 | 2.2% |
-| 14 | `0x82cb2305388c853ecfe9ea83a1604acf58466659` | 647 | 642 | 1,289 | 2.1% |
+| 12 | `0x82cb2305388c853ecfe9ea83a1604acf58466659` | 647 | 752 | 1,399 | 2.3% |
+| 13 | `0xa70fe49c71529808eb881455073beded47f7016c` | 1,379 | 0 | 1,379 | 2.3% |
+| 14 | `0xc96ab83c1b1605c9cf5ecc661a415e41423185d8` | 468 | 880 | 1,348 | 2.2% |
 | 15 | `0xbc66077e3a212c5f255cfc986e7c0508cfeabfd1` | 1,147 | 0 | 1,147 | 1.9% |
 | 16 | `0xfda73b8459f66b6758d1809372df921365053af1` | 1,122 | 16 | 1,138 | 1.9% |
-| 17 | `0xf6519fef3eacfdb7843beea94a887255794438f0` | 910 | 150 | 1,060 | 1.8% |
-| 18 | `0x9e4281619db487c2f577e67a7174ff8f5c5e4706` | 1,000 | 0 | 1,000 | 1.7% |
-| 19 | `0x1af4c2950c5c892d1f4aacd60e8f656a14555e5a` | 878 | 0 | 878 | 1.5% |
+| 17 | `0xf6519fef3eacfdb7843beea94a887255794438f0` | 910 | 150 | 1,060 | 1.7% |
+| 18 | `0x9e4281619db487c2f577e67a7174ff8f5c5e4706` | 1,000 | 0 | 1,000 | 1.6% |
+| 19 | `0x1af4c2950c5c892d1f4aacd60e8f656a14555e5a` | 878 | 0 | 878 | 1.4% |
 | 20 | `0xf73485a61856ab07ad57152151db3ab99df9a8ea` | 0 | 848 | 848 | 1.4% |
 | 21 | `0x03726e10565402a1137960ba06681754be7fe05f` | 355 | 472 | 827 | 1.4% |
 | 22 | `0x07686bedb0102e47d33cec73307d2cc391aff396` | 0 | 794 | 794 | 1.3% |
@@ -42,7 +42,7 @@ Top 10 wallets hold 45.2% of all Respect held. 3 wallets are a smart contract. S
 | 24 | `0x849e1c0b2460979d2f7c77b87b90c65c70406421` | 0 | 670 | 670 | 1.1% |
 | 25 | `0x547f8b793362df477a23af6ee05f8e4e291a2ee4` | 299 | 288 | 587 | 1.0% |
 
-All 175 wallets: `data/respect/2026-12-13.json` or the site.
+All 178 wallets: `data/respect/2026-12-14.json` or the site.
 
 **What this list is and is not** (Zaal's notes from the 31 Oct snapshot, still true until the proposals named execute):
 
@@ -56,17 +56,17 @@ All 175 wallets: `data/respect/2026-12-13.json` or the site.
 
 ## WaveWarZ
 
-wavewarz.info public API, 2026-12-13T18:28:42Z.
+wavewarz.info public API, 2026-12-14T20:01:32Z.
 
 | | |
 |---|--:|
 | Battles | 1,773 (1,565 decided) |
 | By kind | 67 main events, 203 main battles, 1,532 quick, 38 community |
-| Trading volume | 1,028 SOL (about $59,400), last 7 days 2.68 SOL |
-| Paid to artists | 16.33 SOL (about $944), automatic, 1% of volume plus settlement bonus |
-| Trader withdrawals | 536.8 SOL (about $31,014) over 3,765 claims |
+| Trading volume | 1,028 SOL (about $58,639), last 7 days 2.68 SOL |
+| Paid to artists | 16.33 SOL (about $932), automatic, 1% of volume plus settlement bonus |
+| Trader withdrawals | 536.8 SOL (about $30,617) over 3,765 claims |
 | Artists and songs | 1,225 artist names, 1,227 songs |
-| SOL price used | $57.78 |
+| SOL price used | $57.04 |
 
 | # | Artist | Battles | Wins | Win rate | Vol SOL | Songs |
 |--:|---|--:|--:|--:|--:|--:|
