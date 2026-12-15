@@ -1,10 +1,10 @@
 # ZAO stats
 
-Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-14T20:01:23Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
+Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-15T23:50:31Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
 
 ## ZAO Respect holders
 
-Optimism block 160,839,844, 2026-12-14T20:01:23Z.
+Optimism block 160,889,916, 2026-12-15T23:50:31Z.
 
 | | OG Respect (ERC-20) | ZOR Respect (ERC-1155) | Both |
 |---|--:|--:|--:|
@@ -12,7 +12,7 @@ Optimism block 160,839,844, 2026-12-14T20:01:23Z.
 | Contract total | 38,484 (totalSupply) | 22,240 (totalRespect) | |
 | Wallets holding | 122 | 78 | 178 wallets, 22 hold both |
 
-Top 10 wallets hold 44.9% of all Respect held. 6 wallets are a smart contract. Since Zaal's 31 Oct 2026 snapshot (block 158,930,150): 41 transfers, 3 new wallets, 25 balances changed.
+Top 10 wallets hold 44.9% of all Respect held. 6 wallets are a smart contract. Since Zaal's 31 Oct 2026 snapshot (block 158,930,150): 41 transfers, 0 new wallets, 25 balances changed.
 
 | # | Wallet | OG | ZOR | Total | Share |
 |--:|---|--:|--:|--:|--:|
@@ -42,7 +42,7 @@ Top 10 wallets hold 44.9% of all Respect held. 6 wallets are a smart contract. S
 | 24 | `0x849e1c0b2460979d2f7c77b87b90c65c70406421` | 0 | 670 | 670 | 1.1% |
 | 25 | `0x547f8b793362df477a23af6ee05f8e4e291a2ee4` | 299 | 288 | 587 | 1.0% |
 
-All 178 wallets: `data/respect/2026-12-14.json` or the site.
+All 178 wallets: `data/respect/2026-12-15.json` or the site.
 
 **What this list is and is not** (Zaal's notes from the 31 Oct snapshot, still true until the proposals named execute):
 
@@ -56,17 +56,17 @@ All 178 wallets: `data/respect/2026-12-14.json` or the site.
 
 ## WaveWarZ
 
-wavewarz.info public API, 2026-12-14T20:01:32Z.
+wavewarz.info public API, 2026-12-15T23:50:41Z.
 
 | | |
 |---|--:|
-| Battles | 1,773 (1,565 decided) |
-| By kind | 67 main events, 203 main battles, 1,532 quick, 38 community |
-| Trading volume | 1,028 SOL (about $58,639), last 7 days 2.68 SOL |
-| Paid to artists | 16.33 SOL (about $932), automatic, 1% of volume plus settlement bonus |
-| Trader withdrawals | 536.8 SOL (about $30,617) over 3,765 claims |
-| Artists and songs | 1,225 artist names, 1,227 songs |
-| SOL price used | $57.04 |
+| Battles | 1,778 (1,570 decided) |
+| By kind | 67 main events, 203 main battles, 1,537 quick, 38 community |
+| Trading volume | 1,028.9 SOL (about $56,539), last 7 days 2.28 SOL |
+| Paid to artists | 16.35 SOL (about $898), automatic, 1% of volume plus settlement bonus |
+| Trader withdrawals | 537.1 SOL (about $29,516) over 3,772 claims |
+| Artists and songs | 1,228 artist names, 1,230 songs |
+| SOL price used | $54.95 |
 
 | # | Artist | Battles | Wins | Win rate | Vol SOL | Songs |
 |--:|---|--:|--:|--:|--:|--:|
@@ -75,18 +75,18 @@ wavewarz.info public API, 2026-12-14T20:01:32Z.
 | 3 | No Regrets @Hurric4n3Ike x @dopestilo | 20 | 14 | 70% | 1.29 | 1 |
 | 4 | IndieZ | 18 | 13 | 72% | 4.77 | 2 |
 | 5 | HEART OPEN | 28 | 13 | 46% | 3.95 | 1 |
-| 6 | Young Buck | 26 | 11 | 42% | 2.00 | 1 |
-| 7 | NSG Steppin x Kata7yst x LUI | 20 | 11 | 55% | 0.94 | 1 |
-| 8 | Cannon Jones feat Hurric4n3Ike X Makako flow-Fight Flow | 22 | 10 | 45% | 4.83 | 1 |
-| 9 | Dale Vuelta 360 | 18 | 10 | 56% | 4.45 | 1 |
-| 10 | Paradise | 23 | 10 | 43% | 2.85 | 1 |
+| 6 | Paradise | 24 | 11 | 46% | 2.95 | 1 |
+| 7 | Young Buck | 26 | 11 | 42% | 2.00 | 1 |
+| 8 | NSG Steppin x Kata7yst x LUI | 20 | 11 | 55% | 0.94 | 1 |
+| 9 | Cannon Jones feat Hurric4n3Ike X Makako flow-Fight Flow | 22 | 10 | 45% | 4.83 | 1 |
+| 10 | Dale Vuelta 360 | 18 | 10 | 56% | 4.45 | 1 |
 | 11 | AI LUI - A Christmas Love Song | 12 | 10 | 83% | 0.93 | 1 |
 | 12 | Limit Breaker Ft Cannon Jones | 19 | 9 | 47% | 6.11 | 1 |
 | 13 | BestWavez x Hurric4n3Ike (Prod. x Hurric4n3Ike) 432 hz | 16 | 9 | 56% | 0.48 | 1 |
 | 14 | LUI | 13 | 8 | 62% | 88.79 | 2 |
 | 15 | Geek Myth | 10 | 8 | 80% | 39.21 | 2 |
 
-Battles a month: 2026-01 146, 2026-02 179, 2026-03 198, 2026-04 184, 2026-05 135, 2026-06 137, 2026-07 165, 2026-08 154, 2026-09 114, 2026-10 90, 2026-11 66, 2026-12 28.
+Battles a month: 2026-01 146, 2026-02 179, 2026-03 198, 2026-04 184, 2026-05 135, 2026-06 137, 2026-07 165, 2026-08 154, 2026-09 114, 2026-10 90, 2026-11 66, 2026-12 33.
 
 ## How it updates
 
