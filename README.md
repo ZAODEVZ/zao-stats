@@ -1,10 +1,10 @@
 # ZAO stats
 
-Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-21T11:12:47Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
+Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-22T10:48:06Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
 
 ## ZAO Respect holders
 
-Optimism block 161,126,387, 2026-12-21T11:12:47Z.
+Optimism block 161,168,845, 2026-12-22T10:48:06Z.
 
 | | OG Respect (ERC-20) | ZOR Respect (ERC-1155) | Both |
 |---|--:|--:|--:|
@@ -42,7 +42,7 @@ Top 10 wallets hold 44.9% of all Respect held. 6 wallets are a smart contract. S
 | 24 | `0x849e1c0b2460979d2f7c77b87b90c65c70406421` | 0 | 670 | 670 | 1.1% |
 | 25 | `0x547f8b793362df477a23af6ee05f8e4e291a2ee4` | 299 | 288 | 587 | 1.0% |
 
-All 178 wallets: `data/respect/2026-12-21.json` or the site.
+All 178 wallets: `data/respect/2026-12-22.json` or the site.
 
 **What this list is and is not** (Zaal's notes from the 31 Oct snapshot, still true until the proposals named execute):
 
@@ -56,17 +56,17 @@ All 178 wallets: `data/respect/2026-12-21.json` or the site.
 
 ## WaveWarZ
 
-wavewarz.info public API, 2026-12-21T11:12:55Z.
+wavewarz.info public API, 2026-12-22T10:48:16Z.
 
 | | |
 |---|--:|
-| Battles | 1,791 (1,577 decided) |
-| By kind | 68 main events, 208 main battles, 1,545 quick, 38 community |
-| Trading volume | 1,030.8 SOL (about $59,693), last 7 days 2.75 SOL |
-| Paid to artists | 16.39 SOL (about $949), automatic, 1% of volume plus settlement bonus |
-| Trader withdrawals | 538.4 SOL (about $31,180) over 3,796 claims |
-| Artists and songs | 1,233 artist names, 1,237 songs |
-| SOL price used | $57.91 |
+| Battles | 1,796 (1,582 decided) |
+| By kind | 68 main events, 208 main battles, 1,550 quick, 38 community |
+| Trading volume | 1,031.4 SOL (about $59,566), last 7 days 2.52 SOL |
+| Paid to artists | 16.4 SOL (about $947), automatic, 1% of volume plus settlement bonus |
+| Trader withdrawals | 538.7 SOL (about $31,112) over 3,801 claims |
+| Artists and songs | 1,234 artist names, 1,238 songs |
+| SOL price used | $57.75 |
 
 | # | Artist | Battles | Wins | Win rate | Vol SOL | Songs |
 |--:|---|--:|--:|--:|--:|--:|
@@ -75,7 +75,7 @@ wavewarz.info public API, 2026-12-21T11:12:55Z.
 | 3 | No Regrets @Hurric4n3Ike x @dopestilo | 20 | 14 | 70% | 1.29 | 1 |
 | 4 | IndieZ | 23 | 13 | 57% | 5.13 | 3 |
 | 5 | HEART OPEN | 28 | 13 | 46% | 3.95 | 1 |
-| 6 | Paradise | 24 | 11 | 46% | 2.95 | 1 |
+| 6 | Paradise | 25 | 12 | 48% | 3.00 | 1 |
 | 7 | Young Buck | 26 | 11 | 42% | 2.00 | 1 |
 | 8 | NSG Steppin x Kata7yst x LUI | 20 | 11 | 55% | 0.94 | 1 |
 | 9 | Cannon Jones feat Hurric4n3Ike X Makako flow-Fight Flow | 22 | 10 | 45% | 4.83 | 1 |
@@ -86,7 +86,7 @@ wavewarz.info public API, 2026-12-21T11:12:55Z.
 | 14 | LUI | 13 | 8 | 62% | 88.79 | 2 |
 | 15 | Geek Myth | 10 | 8 | 80% | 39.21 | 2 |
 
-Battles a month: 2026-01 146, 2026-02 179, 2026-03 198, 2026-04 184, 2026-05 135, 2026-06 137, 2026-07 165, 2026-08 154, 2026-09 114, 2026-10 90, 2026-11 66, 2026-12 46.
+Battles a month: 2026-01 146, 2026-02 179, 2026-03 198, 2026-04 184, 2026-05 135, 2026-06 137, 2026-07 165, 2026-08 154, 2026-09 114, 2026-10 90, 2026-11 66, 2026-12 51.
 
 ## How it updates
 
