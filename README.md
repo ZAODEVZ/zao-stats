@@ -1,10 +1,10 @@
 # ZAO stats
 
-Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-22T10:48:06Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
+Numbers The ZAO can point at, read from the source every night: who holds ZAO Respect on Optimism (the two contracts), and what WaveWarZ has done (wavewarz.info's public API). Updated 2026-12-23T10:55:14Z. Site: https://zaodevz.github.io/zao-stats/ . Data: `data/` (one JSON per day per source).
 
 ## ZAO Respect holders
 
-Optimism block 161,168,845, 2026-12-22T10:48:06Z.
+Optimism block 161,212,260, 2026-12-23T10:55:14Z.
 
 | | OG Respect (ERC-20) | ZOR Respect (ERC-1155) | Both |
 |---|--:|--:|--:|
@@ -42,7 +42,7 @@ Top 10 wallets hold 44.9% of all Respect held. 6 wallets are a smart contract. S
 | 24 | `0x849e1c0b2460979d2f7c77b87b90c65c70406421` | 0 | 670 | 670 | 1.1% |
 | 25 | `0x547f8b793362df477a23af6ee05f8e4e291a2ee4` | 299 | 288 | 587 | 1.0% |
 
-All 178 wallets: `data/respect/2026-12-22.json` or the site.
+All 178 wallets: `data/respect/2026-12-23.json` or the site.
 
 **What this list is and is not** (Zaal's notes from the 31 Oct snapshot, still true until the proposals named execute):
 
@@ -56,17 +56,17 @@ All 178 wallets: `data/respect/2026-12-22.json` or the site.
 
 ## WaveWarZ
 
-wavewarz.info public API, 2026-12-22T10:48:16Z.
+wavewarz.info public API, 2026-12-23T10:55:22Z.
 
 | | |
 |---|--:|
 | Battles | 1,796 (1,582 decided) |
 | By kind | 68 main events, 208 main battles, 1,550 quick, 38 community |
-| Trading volume | 1,031.4 SOL (about $59,566), last 7 days 2.52 SOL |
-| Paid to artists | 16.4 SOL (about $947), automatic, 1% of volume plus settlement bonus |
-| Trader withdrawals | 538.7 SOL (about $31,112) over 3,801 claims |
+| Trading volume | 1,031.4 SOL (about $60,762), last 7 days 2.52 SOL |
+| Paid to artists | 16.4 SOL (about $966), automatic, 1% of volume plus settlement bonus |
+| Trader withdrawals | 538.7 SOL (about $31,737) over 3,801 claims |
 | Artists and songs | 1,234 artist names, 1,238 songs |
-| SOL price used | $57.75 |
+| SOL price used | $58.91 |
 
 | # | Artist | Battles | Wins | Win rate | Vol SOL | Songs |
 |--:|---|--:|--:|--:|--:|--:|
